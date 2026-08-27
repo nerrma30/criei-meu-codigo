@@ -1,0 +1,6 @@
+def exibir_nome_completo(nome, sobrenome):
+    nome_corrigido = nome.title()
+    sobrenome_corrigido = sobrenome.title()
+    print(f"Nome completo: {nome_corrigido} {sobrenome_corrigido}")
+
+exibir_nome_completo(sobrenome='ribeiro', nome='neilma')
